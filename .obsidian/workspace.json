@@ -1,0 +1,323 @@
+{
+  "main": {
+    "id": "e9e3c2cd1b7cc9f9",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce0355e9772e13e7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "35029f671d0bbaaf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Teoria/Complessità degli algoritmi/limiti inferiori/Il counting sort.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Il counting sort"
+            }
+          },
+          {
+            "id": "5730a7f1d3d80aac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Teoria/Complessità degli algoritmi/limiti inferiori/Il radix sort.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Il radix sort"
+            }
+          },
+          {
+            "id": "ec1ad082642b3993",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Teoria/Complessità degli algoritmi/limiti inferiori/Il counting sort.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Il counting sort"
+            }
+          },
+          {
+            "id": "20eb762139dd9dd5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Teoria/I grafi/I grafi.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "I grafi"
+            }
+          },
+          {
+            "id": "813ae4e07df5fa74",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Teoria/I grafi/I grafi.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "I grafi"
+            }
+          },
+          {
+            "id": "ca9f92fa9923db33",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Teoria/I grafi/Il minimo albero di copertura e l'algoritmo di Kruskal.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Il minimo albero di copertura e l'algoritmo di Kruskal"
+            }
+          },
+          {
+            "id": "9db9db238c77a67a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Teoria/I grafi/L'algoritmo di Dijkstra.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "L'algoritmo di Dijkstra"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3c81c25376d4aac2",
+    "type": "split",
+    "children": [
+      {
+        "id": "8526ed8b9404104c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2b167bb4a52698a5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a598f5d3c37d2266",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "001e78dd5677ffa9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "cc2fac8b3d26c946",
+    "type": "split",
+    "children": [
+      {
+        "id": "6c857094a7201b1a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fe418375cb022bcd",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Teoria/Algoritmi (generale).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Algoritmi (generale)"
+            }
+          },
+          {
+            "id": "8bb00a0b0abcf512",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Teoria/Algoritmi (generale).md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Algoritmi (generale)"
+            }
+          },
+          {
+            "id": "400c062c8096cc28",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3dac2d17fe7b43ce",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "054a058b508e78bd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Teoria/Algoritmi (generale).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Algoritmi (generale)"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "9db9db238c77a67a",
+  "lastOpenFiles": [
+    "Teoria/I grafi/Il minimo albero di copertura e l'algoritmo di Kruskal.md",
+    "Teoria/I grafi/L'algoritmo di Dijkstra.md",
+    "Teoria/I grafi/I grafi.md",
+    "Teoria/I grafi/I multigrafi.md",
+    "Teoria/Complessità degli algoritmi/limiti inferiori/Il radix sort.md",
+    "Teoria/Il metodo dell'hashing/L'hashing.md",
+    "Teoria/Techinche avanzate di programmazione/Programmazione dinamica.md",
+    "Teoria/Techinche avanzate di programmazione/Gli algoritmi greedy.md",
+    "Teoria/I grafi",
+    "Teoria/Techinche avanzate di programmazione",
+    "Teoria/Il metodo dell'hashing",
+    "Pasted image 20260907151956.png",
+    "Teoria/Complessità degli algoritmi/limiti inferiori/Il counting sort.md",
+    "Teoria/Complessità degli algoritmi/limiti inferiori/gli alberi di decisione.md",
+    "Teoria/Complessità degli algoritmi/limiti inferiori/Limite inferiore.md",
+    "EserciziLaboratorio/Lab2/Cenni teorici.md",
+    "EserciziLaboratorio/Lab3/Cenni teorici.md",
+    "EserciziLaboratorio/Lab1/Cenni teorici.md",
+    "Teoria/Complessità degli algoritmi/limiti inferiori",
+    "EserciziLaboratorio/Lab3/Esercizio4",
+    "EserciziLaboratorio/Lab3/Esercizio4.cpp",
+    "EserciziLaboratorio/Lab3/Esercizio3/Esercizio3",
+    "EserciziLaboratorio/Lab3/Esercizio3/output4.txt",
+    "EserciziLaboratorio/Lab3/Esercizio3/input4.txt",
+    "EserciziLaboratorio/Lab3/Esercizio3/output3.txt",
+    "Teoria/Gli heap/Gli heap.md",
+    "Teoria/Gli heap/algoritmo heapsort.md",
+    "Teoria/Pacchetto slides 3/Code di priorità.md",
+    "Teoria/Complessità degli algoritmi/algoritmi, complessità/I programmi ricorsivi.md",
+    "Teoria/Complessità degli algoritmi/algoritmi, complessità/Gli algoritmi di ordinamento ( iterativi e ricorsivi).md",
+    "Teoria/Gli alberi/Esericizi relativi agli alberi.md",
+    "Teoria/Gli alberi/Funzioni sugli alberi binari di ricerca.md",
+    "Teoria/Gli alberi/Funzioni sugli alberi generici.md",
+    "Teoria/Gli alberi/Funzioni sugli alberi binari.md",
+    "Teoria/Gli alberi/La linearizzazione.md",
+    "Teoria/Gli alberi/Gli alberi binari.md",
+    "Teoria/Gli alberi/Alberi binari di ricerca.md",
+    "immagini/albero degenere.png",
+    "immagini/inserimento di un nodo in fondo a una lista di fratelli.png",
+    "immagini/alberi memorizzazione figlio fratello.png",
+    "immagini/memorizzazione a liste multiple.png",
+    "immagini/Alberi generici.png",
+    "immagini/Albero bilanciato e non bilanciato.png",
+    "immagini/metodo divide et impera costanti a,b e k.png",
+    "immagini/metodo divide et impera a e b.png",
+    "immagini/divide et impera moltiplicatori e costanti.png"
+  ]
+}

@@ -1,0 +1,10 @@
+uno
+studente
+di
+ingegneria
+informatica
+libro
+nutella
+sedia
+telefono
+ubuntu
