@@ -4,109 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "ce0355e9772e13e7",
+        "id": "628934780e8817b9",
         "type": "tabs",
         "children": [
           {
-            "id": "35029f671d0bbaaf",
+            "id": "2b0e2b7a148aed04",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Teoria/Complessità degli algoritmi/limiti inferiori/Il counting sort.md",
+                "file": "EserciziLaboratorio/Lab5/Cenni teorici.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Il counting sort"
-            }
-          },
-          {
-            "id": "5730a7f1d3d80aac",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Teoria/Complessità degli algoritmi/limiti inferiori/Il radix sort.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Il radix sort"
-            }
-          },
-          {
-            "id": "ec1ad082642b3993",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Teoria/Complessità degli algoritmi/limiti inferiori/Il counting sort.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Il counting sort"
-            }
-          },
-          {
-            "id": "20eb762139dd9dd5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Teoria/I grafi/I grafi.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "I grafi"
-            }
-          },
-          {
-            "id": "813ae4e07df5fa74",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Teoria/I grafi/I grafi.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "I grafi"
-            }
-          },
-          {
-            "id": "ca9f92fa9923db33",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Teoria/I grafi/Il minimo albero di copertura e l'algoritmo di Kruskal.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Il minimo albero di copertura e l'algoritmo di Kruskal"
-            }
-          },
-          {
-            "id": "9db9db238c77a67a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Teoria/I grafi/L'algoritmo di Dijkstra.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "L'algoritmo di Dijkstra"
+              "title": "Cenni teorici"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -131,7 +46,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Esplora file"
             }
           },
           {
@@ -165,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 201.5
   },
   "right": {
     "id": "cc2fac8b3d26c946",
@@ -261,55 +176,54 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "switcher:Apri selettore rapido": false,
+      "graph:Apri vista grafo": false,
+      "canvas:Crea nuova lavagna": false,
+      "daily-notes:Apri nota giornaliera": false,
+      "templates:Inserisci modello": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false
     }
   },
-  "active": "9db9db238c77a67a",
+  "active": "2b0e2b7a148aed04",
   "lastOpenFiles": [
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/Esame_26_07_03.exe",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/main.cpp.obj",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/main.cpp.ddi",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/main.cpp.obj.d",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/CXX.dd",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/CXXModules.json",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/main.cpp.obj.modmap",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/CXX.dd.rsp",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/main.cpp.obj.ddi",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/main.cpp.obj.ddi.d",
+    "Soluzioni esami passati/Esame 26_07_03/cmake-build-debug/CMakeFiles/Esame_26_07_03.dir/main.cpp.obj.ddi.i",
+    "EserciziLaboratorio/Lab4/Cenni teorici.md",
+    "EserciziLaboratorio/lab6/Cenni teorici.md",
+    "EserciziLaboratorio/Lab5/Cenni teorici.md",
+    "Teoria/Il metodo dell'hashing/L'hashing.md",
+    "Teoria/Gli heap/algoritmo heapsort.md",
+    "Teoria/Gli heap/Gli heap.md",
+    "Teoria/Gli alberi/La linearizzazione.md",
+    "Teoria/Gli alberi/Implementazione dell'albero binario come classe.md",
+    "Teoria/Gli alberi/Gli alberi generici.md",
+    "Teoria/Gli alberi/Gli alberi binari bilanciati - quasi bilanciati e pienamente binari.md",
+    "Teoria/Gli alberi/Gli alberi binari.md",
+    "Teoria/Gli alberi/Funzioni sugli alberi generici.md",
+    "Teoria/Gli alberi/Funzioni sugli alberi binari di ricerca.md",
+    "Teoria/Gli alberi/Funzioni sugli alberi binari.md",
+    "Teoria/Gli alberi/Esericizi relativi agli alberi.md",
+    "Teoria/Gli alberi/Alberi binari di ricerca.md",
+    "Teoria/Complessità degli algoritmi/L'NP completezza/L'NP completezza.md",
+    "Teoria/I grafi/I grafi.md",
     "Teoria/I grafi/Il minimo albero di copertura e l'algoritmo di Kruskal.md",
     "Teoria/I grafi/L'algoritmo di Dijkstra.md",
-    "Teoria/I grafi/I grafi.md",
-    "Teoria/I grafi/I multigrafi.md",
-    "Teoria/Complessità degli algoritmi/limiti inferiori/Il radix sort.md",
-    "Teoria/Il metodo dell'hashing/L'hashing.md",
-    "Teoria/Techinche avanzate di programmazione/Programmazione dinamica.md",
-    "Teoria/Techinche avanzate di programmazione/Gli algoritmi greedy.md",
-    "Teoria/I grafi",
-    "Teoria/Techinche avanzate di programmazione",
-    "Teoria/Il metodo dell'hashing",
-    "Pasted image 20260907151956.png",
-    "Teoria/Complessità degli algoritmi/limiti inferiori/Il counting sort.md",
-    "Teoria/Complessità degli algoritmi/limiti inferiori/gli alberi di decisione.md",
-    "Teoria/Complessità degli algoritmi/limiti inferiori/Limite inferiore.md",
-    "EserciziLaboratorio/Lab2/Cenni teorici.md",
     "EserciziLaboratorio/Lab3/Cenni teorici.md",
-    "EserciziLaboratorio/Lab1/Cenni teorici.md",
-    "Teoria/Complessità degli algoritmi/limiti inferiori",
-    "EserciziLaboratorio/Lab3/Esercizio4",
-    "EserciziLaboratorio/Lab3/Esercizio4.cpp",
-    "EserciziLaboratorio/Lab3/Esercizio3/Esercizio3",
-    "EserciziLaboratorio/Lab3/Esercizio3/output4.txt",
-    "EserciziLaboratorio/Lab3/Esercizio3/input4.txt",
-    "EserciziLaboratorio/Lab3/Esercizio3/output3.txt",
-    "Teoria/Gli heap/Gli heap.md",
-    "Teoria/Gli heap/algoritmo heapsort.md",
-    "Teoria/Pacchetto slides 3/Code di priorità.md",
-    "Teoria/Complessità degli algoritmi/algoritmi, complessità/I programmi ricorsivi.md",
-    "Teoria/Complessità degli algoritmi/algoritmi, complessità/Gli algoritmi di ordinamento ( iterativi e ricorsivi).md",
-    "Teoria/Gli alberi/Esericizi relativi agli alberi.md",
-    "Teoria/Gli alberi/Funzioni sugli alberi binari di ricerca.md",
-    "Teoria/Gli alberi/Funzioni sugli alberi generici.md",
-    "Teoria/Gli alberi/Funzioni sugli alberi binari.md",
-    "Teoria/Gli alberi/La linearizzazione.md",
-    "Teoria/Gli alberi/Gli alberi binari.md",
-    "Teoria/Gli alberi/Alberi binari di ricerca.md",
+    "Teoria/Aspetti avanzati della programmazione ad oggetti/La gestione delle eccezioni.md",
+    "Teoria/Aspetti avanzati della programmazione ad oggetti/concetti di derivazione e legati alle classi/Le funzioni astratte e il polimorfismo.md",
+    "Teoria/Aspetti avanzati della programmazione ad oggetti/concetti di derivazione e legati alle classi/La derivazione.md",
+    "Teoria/Aspetti avanzati della programmazione ad oggetti/concetti di derivazione e legati alle classi/La Meta-programmazione -> funzioni e classi  modello.md",
+    "Pasted image 20260907151956.png",
     "immagini/albero degenere.png",
     "immagini/inserimento di un nodo in fondo a una lista di fratelli.png",
     "immagini/alberi memorizzazione figlio fratello.png",

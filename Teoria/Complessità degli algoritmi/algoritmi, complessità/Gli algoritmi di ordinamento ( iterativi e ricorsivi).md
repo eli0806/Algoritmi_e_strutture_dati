@@ -30,8 +30,8 @@ Breve ripasso sul **selection sort:** Il selection sort è un algoritmo di ordin
 	}
 	
 **Il quickstort**
-  L'idea dietro l'algoritmo quicksort sta nel **dividere un array in due parti ricorsivamente** (prendendo come punto di riferimento **un perno**) e successivamente lavorare separatamente sui due sottoarray (inferiore e superiore, che devono contenere almeno 2 elementi).
-  **Complessità:** O($n^2$)  nel caso peggiore, O(nlog(n) altrimenti a differenza dinuna costante).
+  L'idea dietro l'algoritmo quicksort sta nel **dividere un array in due parti ricorsivamente** (prendendo come punto di riferimento **un perno**) e successivamente lavorare separatamente sui due sottoarray (inferiore e uperiore, che devono contenere almeno 2 elementi).
+  **Csomplessità:** O($n^2$)  nel caso peggiore, O(nlog(n) altrimenti a differenza dinuna costante).
 
 void quicksort ($int A[]$, int inf=0,int sup=n-1){
 	int perno = $A[(inf + sup) /2]$;

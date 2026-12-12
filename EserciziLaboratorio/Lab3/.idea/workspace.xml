@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="86bd0d7e-af01-4ac2-9e0f-5971e0d9c68c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../.obsidian/appearance.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../.obsidian/appearance.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.obsidian/community-plugins.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../.obsidian/community-plugins.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.obsidian/plugins/obsidian-excalidraw-plugin/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/../../.obsidian/plugins/obsidian-excalidraw-plugin/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.obsidian/workspace.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../.obsidian/workspace.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Esempi/QuickSortesempio/quickSort" beforeDir="false" afterPath="$PROJECT_DIR$/../../Esempi/QuickSortesempio/quickSort" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab1/esercizio0" beforeDir="false" afterPath="$PROJECT_DIR$/../Lab1/esercizio0" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab2/Esercizio1" beforeDir="false" afterPath="$PROJECT_DIR$/../Lab2/Esercizio1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab2/Esercizio2" beforeDir="false" afterPath="$PROJECT_DIR$/../Lab2/Esercizio2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab2/Esercizio3" beforeDir="false" afterPath="$PROJECT_DIR$/../Lab2/Esercizio3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /Esercizio1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /Esercizio1.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input1.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input2.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input3.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input4.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input5.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input6.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input7.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input8.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /input9.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output0.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output1.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output2.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output3.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output4.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output5.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output6.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output7.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output8.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio1 /output9.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio2/Esercizio2" beforeDir="false" afterPath="$PROJECT_DIR$/Esercizio2/Esercizio2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio3/Esercizio3" beforeDir="false" afterPath="$PROJECT_DIR$/Esercizio3/Esercizio3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Esercizio4" beforeDir="false" afterPath="$PROJECT_DIR$/Esercizio4" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Teoria/Complessità degli algoritmi/algoritmi, complessità/Gli algoritmi di ordinamento ( iterativi e ricorsivi).md" beforeDir="false" afterPath="$PROJECT_DIR$/../../Teoria/Complessità degli algoritmi/algoritmi, complessità/Gli algoritmi di ordinamento ( iterativi e ricorsivi).md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="2.3.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MpWqyA6AQoRGAk6Q6IxMqOqlXK" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Esercizio4.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="Lab3" TARGET_NAME="Esercizio4.cpp" CONFIG_NAME="Esercizio4.cpp">
+      <option name="sourceFile" value="Esercizio4.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "C/C++ File.Esercizio4.cpp"
+      },
+      "second": "e1f0e99c-6cdd-4736-86c3-6bf7f9313e1c"
+    }
+  ],
+  "modificationCount": 2
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="86bd0d7e-af01-4ac2-9e0f-5971e0d9c68c" name="Changes" comment="" />
+      <created>1796048190794</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796048190794</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

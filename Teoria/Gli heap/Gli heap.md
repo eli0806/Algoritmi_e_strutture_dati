@@ -3,7 +3,7 @@ In ogni **sottoalbero, la radice è maggiore o uguale** a quella di tutti i disc
 
 **Per cosa li usiamo?**
 
-Usiamo gli heap talore ci fosse necessario **trovare rapidamente il minimo o il massimo** tra un insieme di numeri $\to$ Ha complessità O(log n).
+Usiamo gli heap talora  fosse necessario **trovare rapidamente il minimo o il massimo** tra un insieme di numeri $\to$ Ha complessità O(log n).
 Un utilizzo diffuso è quello delle code di priorità e dell'[[algoritmo heapsort]].
 
 **Come li memorizziamo?**
